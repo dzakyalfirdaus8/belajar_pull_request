@@ -1,2 +1,2 @@
 # belajar_pull_request
-AbdullahDzakyAlFirdaus-Kota Semarang
+*Abdullah Dzaky AlFirdaus-Kota Semarang
